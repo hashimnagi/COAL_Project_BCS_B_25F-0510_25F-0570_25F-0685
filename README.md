@@ -53,7 +53,6 @@ COAL_Project_BCS_3B_25F-0510_25F-0570_25F-0685/
 │   └── audio.asm          # PC speaker sound effects (jumps, coins, stomps, power-ups, win/death cues)
 ├── MARIO.COM              # Pre-assembled 16-bit DOS executable binary
 ├── build.bat              # Automated NASM build script
-|── nasm.exe               # nasm file for execution
 └── README.md              # Project documentation
 ```
 
@@ -72,7 +71,7 @@ build.bat
 ```
 Or assemble manually using NASM:
 ```bat
-nasm -f bin -i src/ src/mario.asm -o MARIO.COM
+nasm -f bin src/mario.asm -o MARIO.COM
 ```
 
 ### Running in DOSBox

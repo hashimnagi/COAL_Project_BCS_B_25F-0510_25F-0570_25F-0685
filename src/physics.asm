@@ -304,4 +304,3 @@ collect_map_coins:
     pop bx
     pop ax
     ret
-

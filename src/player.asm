@@ -10,7 +10,6 @@ update_mario:
     push bx
     push cx
     push dx
-
     ; Height and previous feet Y for stomp detection
     mov ax, 16
     cmp byte [mario_form], 0
